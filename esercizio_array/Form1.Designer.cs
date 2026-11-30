@@ -126,6 +126,7 @@
             btn_n2.TabIndex = 8;
             btn_n2.Text = "Visualizzare numero del conto e saldo";
             btn_n2.UseVisualStyleBackColor = true;
+            btn_n2.Click += btn_n2_Click;
             // 
             // btn_n3
             // 

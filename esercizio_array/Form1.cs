@@ -60,11 +60,32 @@ namespace esercizio_array
             lst_nomi.Items.Clear();
             lst_numero.Items.Clear();
             lst_saldo.Items.Clear();
-            for (int i = 0; i < nome.Length; i++)
+            for (int i = 0; i < nomi.Length; i++)
             {
-                lst_nomi.Items.Add(nome[i]);
+                lst_nomi.Items.Add(nomi[i]);
                 lst_numero.Items.Add(numero[i].ToString("D5"));
                 lst_saldo.Items.Add(saldo[i]);
             }
+        }
+
+        private void btn_n2_Click(object sender, EventArgs e)
+        {
+            string cercato = Microsoft.VisualBasic.Interaction.InputBox("Inserisci cognome e nome:", "Ricerca Cliente");
+            bool trovato = false;
+
+            for (int i = 0; i < 7; i++)
+            {
+                if (nomi[i] == cercato)
+                {
+                    MessageBox.Show(nomi[i] + ": " + numero[i] + ", " + saldo[i]);
+                    trovato = true;
+                }
+            }
+
+            if (trovato == false)
+            {
+                MessageBox.Show("Cliente non trovato");
+            }
+        }
     }
 }
