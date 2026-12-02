@@ -15,46 +15,6 @@ namespace esercizio_array
         string[] nomi = { "Rossi Mario", "Bianchi Luigi ", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
         int[] numero = { 11264, 99780, 00342, 03419, 34562, 09887, 02341 };
 
-        private void button5_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void listBox1_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void listBox2_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void listBox3_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lbl_saldo_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void button3_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btn_nomi_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btn_numeri_Click(object sender, EventArgs e)
-        {
-
-        }
-
         private void btn_n1_Click(object sender, EventArgs e)
         {
             lst_nomi.Items.Clear();
@@ -70,22 +30,76 @@ namespace esercizio_array
 
         private void btn_n2_Click(object sender, EventArgs e)
         {
-            string cercato = Microsoft.VisualBasic.Interaction.InputBox("Inserisci cognome e nome:", "Ricerca Cliente");
-            bool trovato = false;
-
-            for (int i = 0; i < 7; i++)
+            if (lst_nomi.SelectedIndex == -1)
             {
-                if (nomi[i] == cercato)
+                MessageBox.Show("Seleziona prima un cliente dalla lista.");
+                return;
+            }
+
+            int i = lst_nomi.SelectedIndex;
+            MessageBox.Show(nomi[i] + ": " + numero[i] + ", " + saldo[i]);
+        }
+
+        private void btn_n3_Click(object sender, EventArgs e)
+        {
+            string elenco = "";
+
+            for (int i = 0; i < saldo.Length; i++)
+            {
+                if (saldo[i] < 0)
                 {
-                    MessageBox.Show(nomi[i] + ": " + numero[i] + ", " + saldo[i]);
-                    trovato = true;
+                    elenco += nomi[i];
                 }
             }
 
-            if (trovato == false)
+            if (elenco == "")
             {
-                MessageBox.Show("Cliente non trovato");
+                MessageBox.Show("Nessun cliente ha il conto in rosso.");
             }
+            else
+            {
+                MessageBox.Show("Clienti con il conto in rosso:" + elenco);
+            }
+        }
+
+        private void btn_n4_Click(object sender, EventArgs e)
+        {
+            if (saldo.Length == 0) return;
+
+            double max = saldo[0];
+            int posMax = 0;
+
+            for (int i = 1; i < saldo.Length; i++)
+            {
+                if (saldo[i] > max)
+                {
+                    max = saldo[i];
+                    posMax = i;
+                }
+            }
+
+            MessageBox.Show("Il cliente con il saldo massimo è: " + nomi[posMax]);
+        }
+
+        private void btn_n5_Click(object sender, EventArgs e)
+        {
+            if (saldo.Length == 0) return;
+
+            double somma = 0;
+
+            for (int i = 0; i < saldo.Length; i++)
+            {
+                somma = somma + saldo[i];
+            }
+
+            double media = somma / saldo.Length;
+
+            MessageBox.Show("La media dei saldi è: " + media.ToString("F2") + " €");
+        }
+
+        private void btn_n6_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

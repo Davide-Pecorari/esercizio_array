@@ -41,35 +41,31 @@
             btn_n4 = new Button();
             btn_n5 = new Button();
             btn_n6 = new Button();
-            lst_risultato = new ListBox();
             SuspendLayout();
             // 
             // lst_nomi
             // 
             lst_nomi.FormattingEnabled = true;
-            lst_nomi.Location = new Point(25, 95);
+            lst_nomi.Location = new Point(68, 95);
             lst_nomi.Name = "lst_nomi";
             lst_nomi.Size = new Size(120, 94);
             lst_nomi.TabIndex = 0;
-            lst_nomi.SelectedIndexChanged += listBox1_SelectedIndexChanged;
             // 
             // lst_numero
             // 
             lst_numero.FormattingEnabled = true;
-            lst_numero.Location = new Point(172, 95);
+            lst_numero.Location = new Point(342, 95);
             lst_numero.Name = "lst_numero";
-            lst_numero.Size = new Size(120, 94);
+            lst_numero.Size = new Size(126, 94);
             lst_numero.TabIndex = 1;
-            lst_numero.SelectedIndexChanged += listBox2_SelectedIndexChanged;
             // 
             // lst_saldo
             // 
             lst_saldo.FormattingEnabled = true;
-            lst_saldo.Location = new Point(321, 95);
+            lst_saldo.Location = new Point(627, 95);
             lst_saldo.Name = "lst_saldo";
-            lst_saldo.Size = new Size(120, 94);
+            lst_saldo.Size = new Size(128, 94);
             lst_saldo.TabIndex = 2;
-            lst_saldo.SelectedIndexChanged += listBox3_SelectedIndexChanged;
             // 
             // lbl_titolo
             // 
@@ -104,12 +100,11 @@
             lbl_saldo.Name = "lbl_saldo";
             lbl_saldo.Size = new Size(0, 15);
             lbl_saldo.TabIndex = 6;
-            lbl_saldo.Click += lbl_saldo_Click;
             // 
             // btn_n1
             // 
             btn_n1.ForeColor = Color.Fuchsia;
-            btn_n1.Location = new Point(25, 212);
+            btn_n1.Location = new Point(68, 212);
             btn_n1.Name = "btn_n1";
             btn_n1.Size = new Size(120, 68);
             btn_n1.TabIndex = 7;
@@ -120,9 +115,9 @@
             // btn_n2
             // 
             btn_n2.ForeColor = Color.Fuchsia;
-            btn_n2.Location = new Point(172, 212);
+            btn_n2.Location = new Point(342, 212);
             btn_n2.Name = "btn_n2";
-            btn_n2.Size = new Size(120, 68);
+            btn_n2.Size = new Size(126, 68);
             btn_n2.TabIndex = 8;
             btn_n2.Text = "Visualizzare numero del conto e saldo";
             btn_n2.UseVisualStyleBackColor = true;
@@ -131,51 +126,46 @@
             // btn_n3
             // 
             btn_n3.ForeColor = Color.Fuchsia;
-            btn_n3.Location = new Point(321, 212);
+            btn_n3.Location = new Point(627, 212);
             btn_n3.Name = "btn_n3";
-            btn_n3.Size = new Size(120, 68);
+            btn_n3.Size = new Size(128, 68);
             btn_n3.TabIndex = 9;
             btn_n3.Text = "Visualizzare cognome e nome delle persone con il conto in rosso";
             btn_n3.UseVisualStyleBackColor = true;
+            btn_n3.Click += btn_n3_Click;
             // 
             // btn_n4
             // 
             btn_n4.ForeColor = Color.Fuchsia;
-            btn_n4.Location = new Point(25, 335);
+            btn_n4.Location = new Point(68, 335);
             btn_n4.Name = "btn_n4";
             btn_n4.Size = new Size(120, 68);
             btn_n4.TabIndex = 10;
             btn_n4.Text = "Visualizzare cognome e nome del cliente che ha il saldo massimo";
             btn_n4.UseVisualStyleBackColor = true;
+            btn_n4.Click += btn_n4_Click;
             // 
             // btn_n5
             // 
             btn_n5.ForeColor = Color.Fuchsia;
-            btn_n5.Location = new Point(172, 335);
+            btn_n5.Location = new Point(342, 335);
             btn_n5.Name = "btn_n5";
-            btn_n5.Size = new Size(120, 68);
+            btn_n5.Size = new Size(126, 68);
             btn_n5.TabIndex = 11;
             btn_n5.Text = "Visualizzare la media dei saldi";
             btn_n5.UseVisualStyleBackColor = true;
-            btn_n5.Click += button5_Click;
+            btn_n5.Click += btn_n5_Click;
             // 
             // btn_n6
             // 
             btn_n6.ForeColor = Color.Fuchsia;
-            btn_n6.Location = new Point(321, 335);
+            btn_n6.Location = new Point(627, 335);
             btn_n6.Name = "btn_n6";
-            btn_n6.Size = new Size(120, 68);
+            btn_n6.Size = new Size(128, 68);
             btn_n6.TabIndex = 12;
             btn_n6.Text = "Visualizzare l'elenco dei cognomi dei clienti ordinati in base al saldo";
             btn_n6.UseVisualStyleBackColor = true;
-            // 
-            // lst_risultato
-            // 
-            lst_risultato.FormattingEnabled = true;
-            lst_risultato.Location = new Point(490, 95);
-            lst_risultato.Name = "lst_risultato";
-            lst_risultato.Size = new Size(282, 304);
-            lst_risultato.TabIndex = 19;
+            btn_n6.Click += btn_n6_Click;
             // 
             // Form1
             // 
@@ -183,7 +173,6 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Teal;
             ClientSize = new Size(800, 450);
-            Controls.Add(lst_risultato);
             Controls.Add(btn_n6);
             Controls.Add(btn_n5);
             Controls.Add(btn_n4);
@@ -219,6 +208,5 @@
         private Button btn_n4;
         private Button btn_n5;
         private Button btn_n6;
-        private ListBox lst_risultato;
     }
 }
