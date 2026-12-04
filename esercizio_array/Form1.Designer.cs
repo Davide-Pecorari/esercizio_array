@@ -41,28 +41,35 @@
             btn_n4 = new Button();
             btn_n5 = new Button();
             btn_n6 = new Button();
+            btn_frecciasu = new Button();
+            btn_frecciagiu = new Button();
+            txt_freccia = new TextBox();
+            btn_conferma = new Button();
             SuspendLayout();
             // 
             // lst_nomi
             // 
+            lst_nomi.ForeColor = Color.Black;
             lst_nomi.FormattingEnabled = true;
-            lst_nomi.Location = new Point(68, 95);
+            lst_nomi.Location = new Point(52, 95);
             lst_nomi.Name = "lst_nomi";
             lst_nomi.Size = new Size(120, 94);
             lst_nomi.TabIndex = 0;
             // 
             // lst_numero
             // 
+            lst_numero.ForeColor = Color.Black;
             lst_numero.FormattingEnabled = true;
-            lst_numero.Location = new Point(342, 95);
+            lst_numero.Location = new Point(215, 95);
             lst_numero.Name = "lst_numero";
             lst_numero.Size = new Size(126, 94);
             lst_numero.TabIndex = 1;
             // 
             // lst_saldo
             // 
+            lst_saldo.ForeColor = Color.Black;
             lst_saldo.FormattingEnabled = true;
-            lst_saldo.Location = new Point(627, 95);
+            lst_saldo.Location = new Point(384, 95);
             lst_saldo.Name = "lst_saldo";
             lst_saldo.Size = new Size(128, 94);
             lst_saldo.TabIndex = 2;
@@ -103,8 +110,9 @@
             // 
             // btn_n1
             // 
-            btn_n1.ForeColor = Color.Fuchsia;
-            btn_n1.Location = new Point(68, 212);
+            btn_n1.FlatStyle = FlatStyle.Flat;
+            btn_n1.ForeColor = Color.Yellow;
+            btn_n1.Location = new Point(52, 221);
             btn_n1.Name = "btn_n1";
             btn_n1.Size = new Size(120, 68);
             btn_n1.TabIndex = 7;
@@ -114,8 +122,9 @@
             // 
             // btn_n2
             // 
-            btn_n2.ForeColor = Color.Fuchsia;
-            btn_n2.Location = new Point(342, 212);
+            btn_n2.FlatStyle = FlatStyle.Flat;
+            btn_n2.ForeColor = Color.Yellow;
+            btn_n2.Location = new Point(215, 221);
             btn_n2.Name = "btn_n2";
             btn_n2.Size = new Size(126, 68);
             btn_n2.TabIndex = 8;
@@ -125,8 +134,9 @@
             // 
             // btn_n3
             // 
-            btn_n3.ForeColor = Color.Fuchsia;
-            btn_n3.Location = new Point(627, 212);
+            btn_n3.FlatStyle = FlatStyle.Flat;
+            btn_n3.ForeColor = Color.Yellow;
+            btn_n3.Location = new Point(384, 221);
             btn_n3.Name = "btn_n3";
             btn_n3.Size = new Size(128, 68);
             btn_n3.TabIndex = 9;
@@ -136,8 +146,9 @@
             // 
             // btn_n4
             // 
-            btn_n4.ForeColor = Color.Fuchsia;
-            btn_n4.Location = new Point(68, 335);
+            btn_n4.FlatStyle = FlatStyle.Flat;
+            btn_n4.ForeColor = Color.Yellow;
+            btn_n4.Location = new Point(52, 320);
             btn_n4.Name = "btn_n4";
             btn_n4.Size = new Size(120, 68);
             btn_n4.TabIndex = 10;
@@ -147,8 +158,9 @@
             // 
             // btn_n5
             // 
-            btn_n5.ForeColor = Color.Fuchsia;
-            btn_n5.Location = new Point(342, 335);
+            btn_n5.FlatStyle = FlatStyle.Flat;
+            btn_n5.ForeColor = Color.Yellow;
+            btn_n5.Location = new Point(215, 320);
             btn_n5.Name = "btn_n5";
             btn_n5.Size = new Size(126, 68);
             btn_n5.TabIndex = 11;
@@ -158,8 +170,9 @@
             // 
             // btn_n6
             // 
-            btn_n6.ForeColor = Color.Fuchsia;
-            btn_n6.Location = new Point(627, 335);
+            btn_n6.FlatStyle = FlatStyle.Flat;
+            btn_n6.ForeColor = Color.Yellow;
+            btn_n6.Location = new Point(384, 320);
             btn_n6.Name = "btn_n6";
             btn_n6.Size = new Size(128, 68);
             btn_n6.TabIndex = 12;
@@ -167,12 +180,58 @@
             btn_n6.UseVisualStyleBackColor = true;
             btn_n6.Click += btn_n6_Click;
             // 
+            // btn_frecciasu
+            // 
+            btn_frecciasu.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_frecciasu.ForeColor = SystemColors.WindowText;
+            btn_frecciasu.Location = new Point(571, 244);
+            btn_frecciasu.Name = "btn_frecciasu";
+            btn_frecciasu.Size = new Size(75, 45);
+            btn_frecciasu.TabIndex = 13;
+            btn_frecciasu.Text = "↑";
+            btn_frecciasu.UseVisualStyleBackColor = true;
+            btn_frecciasu.Click += btn_frecciasu_Click;
+            // 
+            // btn_frecciagiu
+            // 
+            btn_frecciagiu.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_frecciagiu.ForeColor = SystemColors.WindowText;
+            btn_frecciagiu.Location = new Point(571, 324);
+            btn_frecciagiu.Name = "btn_frecciagiu";
+            btn_frecciagiu.Size = new Size(75, 46);
+            btn_frecciagiu.TabIndex = 14;
+            btn_frecciagiu.Text = "↓";
+            btn_frecciagiu.UseVisualStyleBackColor = true;
+            btn_frecciagiu.Click += btn_frecciagiu_Click;
+            // 
+            // txt_freccia
+            // 
+            txt_freccia.Location = new Point(556, 295);
+            txt_freccia.Name = "txt_freccia";
+            txt_freccia.Size = new Size(100, 23);
+            txt_freccia.TabIndex = 15;
+            // 
+            // btn_conferma
+            // 
+            btn_conferma.FlatStyle = FlatStyle.Flat;
+            btn_conferma.Location = new Point(692, 295);
+            btn_conferma.Name = "btn_conferma";
+            btn_conferma.Size = new Size(75, 23);
+            btn_conferma.TabIndex = 16;
+            btn_conferma.Text = "conferma";
+            btn_conferma.UseVisualStyleBackColor = true;
+            btn_conferma.Click += btn_conferma_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Teal;
             ClientSize = new Size(800, 450);
+            Controls.Add(btn_conferma);
+            Controls.Add(txt_freccia);
+            Controls.Add(btn_frecciagiu);
+            Controls.Add(btn_frecciasu);
             Controls.Add(btn_n6);
             Controls.Add(btn_n5);
             Controls.Add(btn_n4);
@@ -208,5 +267,9 @@
         private Button btn_n4;
         private Button btn_n5;
         private Button btn_n6;
+        private Button btn_frecciasu;
+        private Button btn_frecciagiu;
+        private TextBox txt_freccia;
+        private Button btn_conferma;
     }
 }

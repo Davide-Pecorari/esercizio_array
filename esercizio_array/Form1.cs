@@ -23,7 +23,7 @@ namespace esercizio_array
             for (int i = 0; i < nomi.Length; i++)
             {
                 lst_nomi.Items.Add(nomi[i]);
-                lst_numero.Items.Add(numero[i].ToString("D5"));
+                lst_numero.Items.Add(numero[i]);
                 lst_saldo.Items.Add(saldo[i]);
             }
         }
@@ -99,7 +99,73 @@ namespace esercizio_array
 
         private void btn_n6_Click(object sender, EventArgs e)
         {
+            for (int i = 0; i < saldo.Length - 1; i++)
+            {
+                for (int j = 0; j < saldo.Length - 1 - i; j++)
+                {
+                    if (saldo[j] > saldo[j + 1])
+                    {
 
+                        double tempSaldo = saldo[j];
+                        saldo[j] = saldo[j + 1];
+                        saldo[j + 1] = saldo[j];
+
+
+                        string tempNome = nomi[j];
+                        nomi[j] = nomi[j + 1];
+                        nomi[j + 1] = tempNome;
+                    }
+                }
+            }
+
+
+            string elenco = "";
+            for (int i = 0; i < nomi.Length; i++)
+            {
+                elenco += nomi[i] + " (" + saldo[i] + ")\n";
+            }
+
+            MessageBox.Show(elenco, "Ordinati per saldo");
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            lst_nomi.Items.Clear();
+            lst_numero.Items.Clear();
+            lst_saldo.Items.Clear();
+            for (int i = 0; i < nomi.Length; i++)
+            {
+                lst_nomi.Items.Add(nomi[i]);
+                lst_numero.Items.Add(numero[i]);
+                lst_saldo.Items.Add(saldo[i]);
+            }
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btn_frecciasu_Click(object sender, EventArgs e)
+        {
+            if (lst_nomi.SelectedIndex > 0)
+            {
+                lst_nomi.SelectedIndex--;
+            }
+        }
+
+        private void btn_frecciagiu_Click(object sender, EventArgs e)
+        {
+            if (lst_nomi.SelectedIndex < lst_nomi.Items.Count - 1)
+            {
+                lst_nomi.SelectedIndex++;
+            }
+        }
+
+        private void btn_conferma_Click(object sender, EventArgs e)
+        {
+           
         }
     }
 }
